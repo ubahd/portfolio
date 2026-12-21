@@ -79,7 +79,7 @@ export default function Navigation({ onThemeToggle, isDark }: NavigationProps) {
               variant="default"
               onClick={() => {
                 const link = document.createElement('a');
-                link.href = '/David_Ubah_Resume.docx';
+                link.href = `${import.meta.env.BASE_URL}David_Ubah_Resume.docx`;
                 link.download = 'David_Ubah_Resume.docx';
                 document.body.appendChild(link);
                 link.click();
@@ -131,7 +131,7 @@ export default function Navigation({ onThemeToggle, isDark }: NavigationProps) {
               className="w-full"
               onClick={() => {
                 const link = document.createElement('a');
-                link.href = '/David_Ubah_Resume.docx';
+                link.href = `${import.meta.env.BASE_URL}David_Ubah_Resume.docx`;
                 link.download = 'David_Ubah_Resume.docx';
                 document.body.appendChild(link);
                 link.click();

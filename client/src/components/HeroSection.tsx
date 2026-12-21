@@ -72,7 +72,7 @@ export default function HeroSection() {
             size="lg"
             onClick={() => {
               const link = document.createElement('a');
-              link.href = '/David_Ubah_Resume.docx';
+              link.href = `${import.meta.env.BASE_URL}David_Ubah_Resume.docx`;
               link.download = 'David_Ubah_Resume.docx';
               document.body.appendChild(link);
               link.click();
