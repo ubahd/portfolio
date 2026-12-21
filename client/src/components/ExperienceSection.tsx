@@ -17,7 +17,7 @@ export default function ExperienceSection() {
       company: "KeyBank",
       position: "Software Engineer",
       location: "Cleveland, Ohio",
-      period: "August 2021 - Present",
+      period: "August 2021 - November 2026",
       achievements: [
         "Develop reusable components and widgets using React.js, Angular, Bootstrap, SASS, and React hooks",
         "Design and develop full authentication and authorization workflows in Transmit Security console",
