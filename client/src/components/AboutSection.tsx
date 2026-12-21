@@ -5,7 +5,7 @@ export default function AboutSection() {
   const stats = [
     { icon: Briefcase, value: "5+", label: "Years Experience" },
     { icon: Users, value: "4", label: "Companies" },
-    { icon: Award, value: "2", label: "AWS Certifications" },
+    { icon: Award, value: "3", label: "AWS Certifications" },
     { icon: Rocket, value: "10+", label: "Projects Deployed" },
   ];
 
